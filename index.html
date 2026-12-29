@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sowa FC – Football Club, Freetown</title>
+<meta name="description" content="Sowa FC youth football club with teams for Under 10, Under 12, Under 15 and Under 17.">
+<link rel="icon" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="top">
+  <a class="brand" href="#top"><img src="/logo.jpeg" alt="Sowa FC logo"><span>Sowa FC</span></a>
+  <button class="menu-btn" aria-label="Menu" aria-expanded="false">Menu</button>
+  <nav id="links">
+    <a href="#teams">Teams</a><a href="#staff">Staff</a><a href="#gallery">Gallery</a><a href="#join">Join</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <img class="hero-bg" src="team-1.jpg" alt="Sowa FC players posing together before a match">
+  <div class="hero-text">
+    <h1>Sowa FC</h1>
+    <p>Football for every age. Four youth teams, one yellow shirt.</p>
+    <div class="hero-actions"><a class="btn" href="#join">Join the club</a><a class="btn ghost" href="#teams">See our teams</a></div>
+  </div>
+</section>
+
+<section class="wrap" id="teams">
+  <h2>Our teams</h2>
+  <p class="lead">Pick an age group to see who coaches it and when it trains.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
+</section>
+
+<section class="band" id="staff">
+  <div class="wrap">
+    <h2>Manager and coach</h2>
+    <div class="staff">
+      <figure><img src="/manager.jpg" alt="Sowa FC manager holding a trophy"><figcaption><strong id="mName">Club Manager</strong><span>Manager</span></figcaption></figure>
+      <figure><img src="/coach.jpg" alt="Sowa FC coach with a whistle"><figcaption><strong id="cName">Head Coach</strong><span>Coach</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="gallery">
+  <h2>Team photos</h2>
+  <p class="lead">Tap a photo to see it larger.</p>
+  <div class="grid" id="grid">
+
+  </div>
+</section>
+
+<section class="band gold" id="join">
+  <div class="wrap narrow">
+    <h2>Join Sowa FC</h2>
+    <p class="lead">Tell us about the player and we will contact you about trials.</p>
+    <form id="form" novalidate>
+      <label>Player name<input name="player" required autocomplete="name"></label>
+      <label>Age group<select name="age" required><option value="">Choose one</option><option>Under 10</option><option>Under 12</option><option>Under 15</option><option>Under 17</option></select></label>
+      <label>Parent or guardian phone<input name="phone" type="tel" required autocomplete="tel"></label>
+      <button class="btn dark" type="submit">Send request</button>
+      <p class="msg" id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<footer><img src="/logo.jpg" alt=""><span>Sowa FC &middot; Freetown, Sierra Leone</span></footer>
+
+<div class="lightbox" id="lb" hidden><button aria-label="Close">&times;</button><img alt=""></div>
+<script src="script.js"></script>
+</body>
+</html>
