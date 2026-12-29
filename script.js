@@ -3,10 +3,10 @@ const CLUB = {
   manager: "Club Manager",   // put the manager's real name
   coach: "Head Coach",       // put the coach's real name
   teams: [
-    { id: "u10", name: "Under 10", ages: "Players up to 10 years", coach: "To be added", days: "Saturday, 4:00 PM", squad: "To be added", about: "Our youngest players learn ball control, passing and the joy of the game.", photo: "/under1211.jpeg" },
-    { id: "u12", name: "Under 12", ages: "Players up to 12 years", coach: "To be added", days: "Saturday, 4:00 PM", squad: "To be added", about: "Players build teamwork and match skills. Seen here at Carlton Stadium on match day.", photo: "/u12-2.jpg" },
-    { id: "u15", name: "Under 15", ages: "Players up to 15 years", coach: "To be added", days: "Saturday, 4:00 PM", squad: "To be added", about: "Tactics, fitness and competitive matches in community tournaments.", photo: "/under15.jpeg" },
-    { id: "u17", name: "Under 17", ages: "Players up to 17 years", coach: "To be added", days: "Saturday, 4:00 PM", squad: "To be added", about: "Our senior youth side, preparing players for the next level.", photo: "/team-2.jpg" }
+    { id: "u10", name: "Under 10", ages: "Players up to 10 years", coach: "To be added", days: "Friday&Saturday, 4:00 PM", squad: "To be added", about: "Our youngest players learn ball control, passing and the joy of the game.", photo: "/under1211.jpeg" },
+    { id: "u12", name: "Under 12", ages: "Players up to 12 years", coach: "To be added", days: "Friday&Saturday, 4:00 PM", squad: "To be added", about: "Players build teamwork and match skills. Seen here at Carlton Stadium on match day.", photo: "/u12-2.jpg" },
+    { id: "u15", name: "Under 15", ages: "Players up to 15 years", coach: "To be added", days: "Friday&Saturday, 4:00 PM", squad: "To be added", about: "Tactics, fitness and competitive matches in community tournaments.", photo: "/under15.jpeg" },
+    { id: "u17", name: "Under 17", ages: "Players up to 17 years", coach: "To be added", days: "Friday&Saturday, 4:00 PM", squad: "To be added", about: "Our senior youth side, preparing players for the next level.", photo: "/team-2.jpg" }
   ],
   gallery: [
     ["/team-1.jpg","Team "],
@@ -63,7 +63,7 @@ mb.onclick = () => mb.setAttribute("aria-expanded", links.classList.toggle("open
 links.onclick = () => { links.classList.remove("open"); mb.setAttribute("aria-expanded", false); };
 
 // Join form (opens WhatsApp; set your club number, digits only with country code)
-const CLUB_WHATSAPP = "23231668196";
+const CLUB_WHATSAPP = "23234692027";
 $("#form").onsubmit = e => {
   e.preventDefault();
   const f = new FormData(e.target), msg = $("#msg");
